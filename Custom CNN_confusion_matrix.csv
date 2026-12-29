@@ -1,0 +1,7 @@
+,freshapples,freshbanana,freshoranges,rottenapples,rottenbanana,rottenoranges
+freshapples,394,0,0,1,0,0
+freshbanana,0,380,0,1,0,0
+freshoranges,0,0,372,0,0,16
+rottenapples,4,0,0,594,2,1
+rottenbanana,0,0,0,0,530,0
+rottenoranges,0,0,0,0,0,403

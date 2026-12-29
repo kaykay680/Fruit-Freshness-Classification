@@ -1,0 +1,21 @@
+{
+    "model_name": "EfficientNetB0",
+    "image_height": 128,
+    "image_width": 128,
+    "color_channels": 3,
+    "number_of_classes": 6,
+    "input_pixel_range": [
+        0,
+        255
+    ],
+    "validation_macro_f1": 0.9982598176659452,
+    "test_accuracy": 0.9981467753891772,
+    "macro_precision": 0.9978733965738177,
+    "macro_recall": 0.9985391224269823,
+    "macro_f1": 0.9982011087616646,
+    "colab_inference_time_ms": 343.75033943327554,
+    "deployment_model_size_mib": 16.89246940612793,
+    "tensorflow_version": "2.22.0",
+    "model_filename": "best_efficientnetb0.keras",
+    "model_url": "https://github.com/kaykay680/fruit-freshness-classification/releases/download/v1.0/best_efficientnetb0.keras"
+}
