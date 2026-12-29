@@ -79,9 +79,16 @@ Run the Streamlit application:
 The application automatically downloads the selected
 trained model from GitHub Releases when required.
 
-## Dashboard URL
+## Live Dashboard
 
-To be added after Streamlit deployment.
+The Fruit Freshness Classification Dashboard is deployed
+on Streamlit Community Cloud.
+
+[Launch the Live Dashboard](https://fruit-freshness-classification-yipyuqi-231021442.streamlit.app/)
+
+Users can upload fruit images to obtain predicted classes,
+confidence scores, inference times and classification
+probabilities using the selected EfficientNetB0 model.
 
 ## Technologies
 
